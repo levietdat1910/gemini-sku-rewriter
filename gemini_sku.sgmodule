@@ -1,0 +1,9 @@
+
+#!name=Gemini SKU Sniffer
+#!desc=Chi do SKU Google One / Gemini
+
+[Script]
+gemini_sku = type=http-response,pattern=^https?:\/\/.*\.google(apis)?\.com\/,requires-body=1,max-size=0,script-path=https://raw.githubusercontent.com/levietdat1910/gemini-sku-rewriter/main/gemini_sku.js
+
+[MITM]
+hostname = %APPEND% *.google.com, *.googleapis.com
